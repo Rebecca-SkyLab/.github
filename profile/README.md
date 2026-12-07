@@ -4,7 +4,7 @@
 
 <p align="center"><b>Laboratório "semi-aberto" de pesquisas que envolvam objetos voadores identificáveis (ou não) e qualquer coisa que minha mente mandar</b></p>
 
-> ⚠️ Fins puramente didáticos, não utilize as informações vistas aqui como fonte primária (sendo a única exceção se for pautado e confiado por um artigo ou pesquisa verificados por uma banca), sem uso para um voo real (para esse fim, consulte fontes oficiais das autoridades), todas as referências e dados serão disponibilizados em seus devidos repos. Sempre verifique cada informação citada, como objeto de pesquisa, poderá conter erros, todos os testes são realizados por meu lab pessoal, os resultados são frutos do meu ecossistema, sempre tente reproduzir no seu.
+> ⚠️ Fins puramente didáticos, não utilize as informações vistas aqui como fonte primária (sendo a única exceção se for pautado e confiado por um artigo ou pesquisa verificados por uma banca). Sempre verifique cada informação citada, como objeto de pesquisa, poderá conter erros, todos os testes são realizados por meu lab pessoal, os resultados são frutos do meu ecossistema, sempre tente reproduzir no seu.
 
 ## Sobre
 Segundo o professor e palestrante Pierluigi Piazzi, ensinar o conteúdo mesmo que para si mesmo é a melhor forma de consolidar o que foi estudado. 
