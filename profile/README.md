@@ -31,5 +31,5 @@ Em breve
 ---
 
 <p align="center">
-  <img src="https://github.com/jm-works/jm-works/raw/main/src/MeProfile.gif" alt="jose" width="100">
+  <img src="src/rebecca_coffee.gif" alt="coffee" width="130">
 </p>
