@@ -31,5 +31,5 @@ Em breve
 ---
 
 <p align="center">
-  <img src="src/rebecca-coffee.gif" alt="coffee" width="130">
+  <img src="src/rebecca-coffee.gif" alt="coffee" width="150">
 </p>
